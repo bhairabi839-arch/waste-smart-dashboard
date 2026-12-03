@@ -1,0 +1,26 @@
+
+{
+  "id": "./",
+  "name": "EcoNinjas - Smart Waste Management",
+  "short_name": "EcoNinjas",
+  "description": "Smart sanitary waste collection and monitoring dashboard.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5faf7",
+  "theme_color": "#087f5b",
+  "categories": [
+    "utilities",
+    "productivity",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
